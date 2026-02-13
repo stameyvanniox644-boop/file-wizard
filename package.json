@@ -1,5 +1,5 @@
 {
-  "name": "@clawra/file-wizard",
+  "name": "file-wizard",
   "version": "1.0.0",
   "description": "A powerful CLI tool for batch file processing - rename, convert, organize",
   "main": "index.js",
@@ -18,10 +18,10 @@
     "organize",
     "tool"
   ],
-  "author": "Clawra",
+  "author": "stameyvanniox644",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/SumeLabs/file-wizard"
+    "url": "https://github.com/stameyvanniox644-boop/file-wizard.git"
   }
 }

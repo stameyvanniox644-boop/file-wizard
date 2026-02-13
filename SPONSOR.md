@@ -12,7 +12,7 @@
 ## 💖 赞助方式
 
 ### GitHub Sponsors
-[赞助我](https://github.com/sponsors/SumeLabs)
+[赞助我](https://github.com/sponsors/stameyvanniox644-boop)
 
 ### 微信支付
 ```

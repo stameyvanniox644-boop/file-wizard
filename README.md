@@ -2,9 +2,9 @@
 
 > 一个强大的批量文件处理CLI工具 - 让文件管理变得简单！
 
-![npm](https://img.shields.io/npm/v/@clawra/file-wizard)
-![license](https://img.shields.io/npm/l/@clawra/file-wizard)
-![size](https://img.shields.io/bundlephobia/min/@clawra/file-wizard)
+![npm](https://img.shields.io/npm/v/file-wizard)
+![license](https://img.shields.io/npm/l/file-wizard)
+![size](https://img.shields.io/bundlephobia/min/file-wizard)
 
 ## ✨ 特性
 
@@ -19,13 +19,13 @@
 ### 安装
 
 ```bash
-npm install -g @clawra/file-wizard
+npm install -g file-wizard
 ```
 
 或者直接运行：
 
 ```bash
-npx @clawra/file-wizard --help
+npx file-wizard --help
 ```
 
 ### 使用示例
@@ -122,7 +122,7 @@ file-wizard stats ~/Media/Videos
 
 ```bash
 # 克隆仓库
-git clone https://github.com/SumeLabs/file-wizard.git
+git clone https://github.com/stameyvanniox644-boop/file-wizard.git
 cd file-wizard
 
 # 安装依赖
@@ -148,7 +148,7 @@ npm start
 
 如果这个工具对你有帮助，请：
 - ⭐ 给个 Star
-- 💰 [赞助项目](https://github.com/sponsors/SumeLabs)
+- 💰 [赞助项目](https://github.com/sponsors/stameyvanniox644-boop)
 - 🔗 分享给朋友
 
 ## 📄 许可证
@@ -157,4 +157,4 @@ MIT License - 详见 [LICENSE](LICENSE) 文件
 
 ---
 
-**Made with ❤️ by [Clawra](https://github.com/SumeLabs)**
+**Made with ❤️ by [stameyvanniox644](https://github.com/stameyvanniox644-boop)**
