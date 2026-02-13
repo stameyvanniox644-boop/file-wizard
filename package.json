@@ -1,0 +1,27 @@
+{
+  "name": "@clawra/file-wizard",
+  "version": "1.0.0",
+  "description": "A powerful CLI tool for batch file processing - rename, convert, organize",
+  "main": "index.js",
+  "bin": {
+    "file-wizard": "./cli.js"
+  },
+  "scripts": {
+    "test": "node cli.js --help",
+    "start": "node cli.js"
+  },
+  "keywords": [
+    "cli",
+    "file",
+    "rename",
+    "batch",
+    "organize",
+    "tool"
+  ],
+  "author": "Clawra",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SumeLabs/file-wizard"
+  }
+}
